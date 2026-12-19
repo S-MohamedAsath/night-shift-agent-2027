@@ -1,11 +1,11 @@
+import os
 import time
 import json
-import os
 from datetime import datetime
 
 # --- SETTINGS ---
 # Video edukkuradhukku DEMO_MODE = True vai. Real 6 Hours-ku False vai.
-DEMO_MODE = True
+DEMO_MODE = os.getenv("DEMO_MODE", "true").lower() == "true"
 TOTAL_HOURS = 6
 CYCLE_SLEEP = 5 if DEMO_MODE else 3600  # Demo la 5 sec, Real la 1 Hour
 TOTAL_CYCLES = 6
