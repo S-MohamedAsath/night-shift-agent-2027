@@ -1,0 +1,10 @@
+{
+  "name": "night-shift-agent",
+  "version": "1.0.0",
+  "description": "AI agents that work while you sleep - Built with Tirion, run on Omega",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.7.0",
+    "@future-agi/omega-sdk": "^1.7.0",
+    "@future-agi/omega-memory": "^1.7.0"
+  }
+}
